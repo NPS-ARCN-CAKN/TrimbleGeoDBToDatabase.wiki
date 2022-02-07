@@ -1,0 +1,1 @@
+2022-01-26 SDMiller: Nick made extensive improvements to the python script. I completely overwrote the existing code with his improvements and committed with documentation of his list of changes. I did not test the code at the time of commit.
